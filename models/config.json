@@ -36,5 +36,6 @@
     "clv": 10000,
     "offer_cost": 1000,
     "success_rate": 0.3
-  }
+  },
+  "tier_cut_low": 0.35
 }
